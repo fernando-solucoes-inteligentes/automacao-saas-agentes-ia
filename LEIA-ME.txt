@@ -1,0 +1,15 @@
+FERNANDO SOLUÇÕES INTELIGENTES — ATUALIZAÇÃO VISUAL
+
+Conteúdo:
+- index.html: versão para publicação no GitHub Pages
+- TESTE-Fernando-Solucoes-Inteligentes.html: arquivo para abrir localmente no navegador
+
+Atualizações:
+- brilho neon e luz nos botões;
+- animação de zoom e elevação ao passar o mouse;
+- efeitos nos controles do carrossel e indicadores;
+- efeitos sonoros curtos após ativar o botão ♫;
+- botão flutuante de WhatsApp com brilho e animação.
+
+O botão WhatsApp usa o número comercial configurado no site: 5561981261223.
+Para publicar, substitua o index.html do repositório pelo index.html deste pacote.
